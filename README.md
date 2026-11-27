@@ -319,3 +319,31 @@ This project demonstrates the integration of Agentic AI concepts, Machine Learni
 The application combines experimental stage classification, patient record management, AI-assisted explanations and automated PDF reporting in a unified dashboard.
 
 The project provides a foundation for further research in responsible AI-assisted healthcare applications.
+## Dashboard Screenshots
+
+All patient information shown is synthetic and intended
+for educational demonstrations.
+
+### 1. ML Stage Prediction
+![ML Stage Prediction](01_ml_stage_prediction.png)
+
+### 2. ML Prediction Output
+![ML Prediction Output](02_ml_prediction_output.png)
+
+### 3. Model Testing Results
+![Model Testing Results](03_model_testing_results.png)
+
+### 4. Model Accuracy
+![Model Accuracy](04_model_accuracy.png)
+
+### 5. Existing Patient Records
+![Existing Patient Records](05_existing_patient_records.png)
+
+### 6. PDF Report and Explanation
+![PDF Report](06_pdf_report_and_explanation.png)
+
+### 7. Patient Medical History
+![Patient Medical History](07_patient_medical_history.png)
+
+### 8. Gemini AI Assistant
+![Gemini AI Assistant](08_gemini_ai_assistant.png)
