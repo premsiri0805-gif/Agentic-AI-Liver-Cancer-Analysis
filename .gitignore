@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+reports/
+*.db
+app_backup.py
+SMART_ENERGY_DASHBOARD_project/

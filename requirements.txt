@@ -1,0 +1,9 @@
+gradio
+pandas
+numpy
+joblib
+python-dotenv
+google-genai
+reportlab
+scikit-learn
+imbalanced-learn
